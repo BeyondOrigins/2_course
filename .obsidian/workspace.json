@@ -20,6 +20,20 @@
               "icon": "lucide-file",
               "title": "КПО Лекции"
             }
+          },
+          {
+            "id": "a5e3d4ca3f404412",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "КПО/КПО Must read.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "КПО Must read"
+            }
           }
         ]
       }
@@ -182,7 +196,7 @@
       "bases:Create new base": false
     }
   },
-  "active": "fa1563272464358a",
+  "active": "ad41c89b6cae751e",
   "lastOpenFiles": [
     "КПО/КПО Must read.md",
     "КПО/КПО Лекции.md",
