@@ -18,3 +18,9 @@ https://ru.hexlet.io/blog/posts/vidy-testirovaniya
 https://habr.com/ru/articles/549054/
 https://habr.com/ru/articles/169381/
 Принципы Юнит-Тестирования | Хориков Владимир
+
+## Порождающие паттерны GoF
+https://refactoringguru.cn/ru/design-patterns/creational-patterns
+https://metanit.com/sharp/patterns/2.1.php
+https://habr.com/ru/articles/210288/
+
