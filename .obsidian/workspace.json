@@ -22,17 +22,31 @@
             }
           },
           {
-            "id": "ea5474052732dd1f",
+            "id": "08de5ec259e196ad",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "КПО/Лекции/Лекция 1. Введение в КПО.md",
+                "file": "АиСД/Лекции/Лекция 4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Лекция 1. Введение в КПО"
+              "title": "Лекция 4"
+            }
+          },
+          {
+            "id": "ca6d34f27215970f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "АиСД/Лекции/Лекция 3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Лекция 3"
             }
           }
         ],
@@ -209,9 +223,16 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ea5474052732dd1f",
+  "active": "08de5ec259e196ad",
   "lastOpenFiles": [
     "КПО/Лекции/Лекция 4. Порождающие паттерны GoF.md",
+    "АиСД/Лекции/Лекция 4.md",
+    "АиСД/Лекции/Лекция 3.md",
+    "АиСД/Images/Screenshot 2026-10-02 at 18.41.03.png",
+    "АиСД/Images/Screenshot 2026-10-02 at 18.40.24.png",
+    "АиСД/Images/Screenshot 2026-10-02 at 18.35.50.png",
+    "АиСД/Images/Screenshot 2026-10-02 at 18.33.22.png",
+    "АиСД/Images/Screenshot 2026-10-02 at 18.29.13.png",
     "КПО/Лекции/Лекция 1. Введение в КПО.md",
     "КПО/Лекции/Лекция 2. Внедрение зависимостей.md",
     "КПО/КПО Must read.md",
@@ -222,12 +243,6 @@
     "КПО/Images/Screenshot 2026-10-01 at 19.59.01.png",
     "КПО/Images/Screenshot 2026-10-01 at 19.54.01.png",
     "КПО/Images/Screenshot 2026-10-01 at 19.53.03.png",
-    "КПО/Images/Screenshot 2026-10-01 at 19.51.59.png",
-    "КПО/Images/Screenshot 2026-10-01 at 19.41.51.png",
-    "КПО/Images/Screenshot 2026-10-01 at 19.39.00.png",
-    "КПО/Images/Screenshot 2026-10-01 at 19.38.40.png",
-    "КПО/Images/Screenshot 2026-10-01 at 19.34.30.png",
-    "АиСД/Лекции/Лекция 3.md",
     "Тервер",
     "Англ. экз/Graph desc.md",
     "Англ. экз/Books/~$wn idioms.docx",
