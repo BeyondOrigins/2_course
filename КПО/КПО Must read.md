@@ -24,3 +24,7 @@ https://refactoringguru.cn/ru/design-patterns/creational-patterns
 https://metanit.com/sharp/patterns/2.1.php
 https://habr.com/ru/articles/210288/
 
+## Поведенческие паттерны GoF
+https://refactoringguru.cn/ru/design-patterns
+https://metanit.com/sharp/patterns
+https://habr.com/ru/articles/210288/
