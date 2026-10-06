@@ -10,5 +10,6 @@
   },
   "strictLineBreaks": false,
   "showInlineTitle": true,
-  "showLineNumber": false
+  "showLineNumber": false,
+  "alwaysUpdateLinks": true
 }
