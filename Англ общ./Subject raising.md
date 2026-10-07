@@ -1,5 +1,4 @@
-#определение
-# Subject Raising
+#определение #EngGen
 ## Definition
 Subject raising: the subject of a subordinate `that`-clause becomes the subject of the main clause, and the verb of the subordinate clause becomes a `to`-infinitive.
 - It seems (that **you** are worried). → **You** seem to be worried.
@@ -8,13 +7,13 @@ Subject raising: the subject of a subordinate `that`-clause becomes the subject 
 A sentence like "It seems that you are worried" can be rewritten by taking the subject of the subordinate clause and making it the subject of the main clause, followed by a `to`-infinitive. The form of the infinitive shows how the time of the action relates to the main verb.
 ## Which words can be used
 
-| Group | Example |
-|---|---|
-| ✔ **verbs of seeming**: appear, seem<br>✘ we can't use *look, sound, feel* | You seem/appear to be right. |
-| ✔ **adjectives of probability**: sure, certain, (un)likely<br>✘ we can't use *probable, possible, uncertain, inevitable*<br>✔ **bound** is used only in raised subject constructions: You're bound to pass the exam.<br>✘ we can't say "It's bound that you'll pass the exam" | You're likely/sure to be right. |
-| ✔ **passive reporting verbs**: be said, be thought, be known, be believed, etc. | He's said/known/thought to be dangerous. |
-| ✔ **passive verbs of expectation**: be expected, be required, be supposed | He's expected/supposed/required to be here soon.<br>"He's supposed to come" means "it was expected that he would come"; the verb *suppose* by itself doesn't have the same sense of expectation. |
-| ✔ **verbs of happening**: happen, turn out<br>✘ we can't use *occur* | We turned out to be the only guests.<br>Dave happened to come to visit us yesterday (it happened unexpectedly).<br>"happen" gives the idea that something occurs or is done without being planned. |
+| Group                                                                                                                                                                                                                                                                         | Example                                                                                                                                                                                            |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ✔ **verbs of seeming**: appear, seem<br>✘ We can't use *look, sound, feel*                                                                                                                                                                                                    | You seem/appear to be right.                                                                                                                                                                       |
+| ✔ **adjectives of probability**: sure, certain, (un)likely<br>✘ we can't use *probable, possible, uncertain, inevitable*<br>✔ **bound** is used only in raised subject constructions: You're bound to pass the exam.<br>✘ we can't say "It's bound that you'll pass the exam" | You're likely/sure to be right.                                                                                                                                                                    |
+| ✔ **passive reporting verbs**: be said, be thought, be known, be believed, etc.                                                                                                                                                                                               | He's said/known/thought to be dangerous.                                                                                                                                                           |
+| ✔ **passive verbs of expectation**: be expected, be required, be supposed                                                                                                                                                                                                     | He's expected/supposed/required to be here soon.<br>"He's supposed to come" means "it was expected that he would come"; the verb *suppose* by itself doesn't have the same sense of expectation.   |
+| ✔ **verbs of happening**: happen, turn out<br>✘ we can't use *occur*                                                                                                                                                                                                          | We turned out to be the only guests.<br>Dave happened to come to visit us yesterday (it happened unexpectedly).<br>"happen" gives the idea that something occurs or is done without being planned. |
 ## Forms of the infinitive
 
 | Infinitive | Use and examples |
