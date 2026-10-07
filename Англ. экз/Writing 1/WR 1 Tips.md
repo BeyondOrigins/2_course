@@ -1,8 +1,9 @@
 #IELTS
 # Tips Wr 1
 ==Show = give information = provide information on /about = ????==
-==1. 10 percent / per cent ≠ percentage==
-==2. percentage = proportion = share = fraction = segment==
+1. ==10 percent / per cent ≠ percentage==
+2. ==percentage = proportion = share = fraction = segment==
+
 **Proportions**
 You can use fractions, sa half' or '½', or you can use percentages - 50% or fifty percent. Depending on the diagram, it may be difficult or impossible to be precise, so you may want to modify these numbers. You can do this in the following ways:
 A number which is slightly greater than a certain proportion like 50% could be described as *just over 50%/half*, *a little over 50%/half*, *slightly over 50%/half*.
@@ -12,18 +13,21 @@ If you want to emphasise a larger difference, you could say *'well under/over'.*
 ==3. the number + Countable noun (e.g. the number of people)==
 ==the amount + Uncountable noun (e.g. the amount of water)==
 ==the quantity + Count/Uncountable nouns (e.g. the quantity of people / water)==
+
 **Quantifiers**
-> For <u>countable nouns</u> you can use:
+
+> [!important] Quantifiers
+ For <u>countable nouns</u> you can use:
 > - a large number of, a significant number of, several, a small number of or a few.
 > For <u>uncountable nouns</u> you can use:
 > - a large amount of, a great deal of, a significant amount of, a small amount of, a little.
 
 4. account for = represent = constitute = equal = be equal to
 5. Prepositions
-- Sales increased **from 6% to 10%, by 4%.**
-- There was **an increase of 4%** in sales.
+	- Sales increased **from 6% to 10%, by 4%.**
+	- There was **an increase of 4%** in sales.
 
-==6. over a 10-year period between 2015 and 2025 = from 2015 to 2025==
+6. ==over a 10-year period between 2015 and 2025 = from 2015 to 2025==
 7. Tenses (1990? 2024? 2030?)
 8. Grammar structures:
 - **verb + adverb**
