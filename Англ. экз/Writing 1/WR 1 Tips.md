@@ -1,5 +1,5 @@
-#IELTS
-# Tips Wr 1
+#IELTS #WR1
+
 ==Show = give information = provide information on /about = ????==
 1. ==10 percent / per cent ≠ percentage==
 2. ==percentage = proportion = share = fraction = segment==
