@@ -38,6 +38,6 @@ between 1997 and 2017 = over a 20-year period between 1997 and 2017
 ## Overview
 ![[Pasted image 20261008004947.png]]
 Intro: The line graph compares the fast food consumption of teenagers in Australia over a 25- period between 1975 and 2000.
-Overview:  Overall, the consumption of fish and chips, which were the most popular food at the beginning,  declined over the period, whereas the amount of pizza and hamburgers that were eaten increased. 
-2 fetures:
+Overview:  Overall, the consumption of fish and chips, which were the most popular food at the beginning,  declined over the period, whereas the amount of pizza and hamburgers that were eaten increased.
+2 features:
 ![[Screenshot 2026-10-08 at 00.50.32.png]]

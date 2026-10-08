@@ -10,7 +10,7 @@ A number which is slightly greater than a certain proportion like 50% could be d
 A number which is slightly less can be described in the same way using *just under*, *a little under*, *slightly under*. You could also say *'almost 50%'*.
 If you are unsure of the exact amount, you can say *'about/approximately/around/roughly 50%'*.
 If you want to emphasise a larger difference, you could say *'well under/over'.* For example, *'well over 50% of customers returned for a second visit'*.
-==3. the number + Countable noun (e.g. the number of people)==
+3. ==the number + Countable noun (e.g. the number of people)==
 ==the amount + Uncountable noun (e.g. the amount of water)==
 ==the quantity + Count/Uncountable nouns (e.g. the quantity of people / water)==
 

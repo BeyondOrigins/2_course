@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Англ. экз/Writing 1/WR 1 Tips.md",
+                "file": "Англ. экз/Writing 1/Graph desc.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "WR 1 Tips"
+              "title": "Graph desc"
             }
           }
         ],
@@ -209,7 +209,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 240.1007080078125
+    "width": 240.1007080078125,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -223,11 +224,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c13f37f6fd9ee45e",
+  "active": "f3ebc8fc7944e286",
   "lastOpenFiles": [
+    "Англ. экз/Writing 1/WR 1 Tips.md",
     "Англ. экз/Images/Pasted image 20261008005528.png",
     "Англ. экз/Writing 1/Graph desc.md",
-    "Англ. экз/Writing 1/WR 1 Tips.md",
     "Англ. экз/Writing 1/Tahasoni wr 1.pdf",
     "Англ. экз/Writing 1/Tips Wr 1 1.docx",
     "Введение в кибербез/Лекция 4.md",
@@ -242,7 +243,6 @@
     "Англ. экз/Images/Screenshot 2026-10-08 at 00.42.05.png",
     "Англ. экз/Images/Screenshot 2026-10-08 at 00.41.36.png",
     "Англ. экз/Images",
-    "Англ. экз/Images/Screenshot 2026-10-08 at 00.40.39.png",
     "Англ. экз/Reading/Skimming and scanning.md",
     "Англ. экз/Speaking.md",
     "Англ. экз/Reading",
