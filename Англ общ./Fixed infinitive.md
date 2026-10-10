@@ -1,0 +1,31 @@
+![[Screenshot 2026-10-10 at 19.33.56.png]]
+
+# Commonly used infinitive phrases
+- to add insult to injury
+- to be (perfectly) honest
+- to be exact
+- to be fair
+- to be more precise
+- to be sure
+- to begin (start) with
+- to cap it all
+- to come back to my earlier point
+- to cut a long story short
+- to make a long story short (US)
+- to give them their proper name/title
+- to make matters worse
+- to name (but/just) a few
+- to put it another way
+- to put it bluntly
+- to put it briefly
+- to put it in a nutshell
+- to put it mildly
+- to put it simply
+- not to put too fine a point on it
+- to return to the matter
+- to say nothing of
+- to say the least
+- needless to say
+- to sum up
+- to take an example
+- to tell the truth
