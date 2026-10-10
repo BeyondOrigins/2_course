@@ -106,7 +106,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -265,8 +265,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 240.1007080078125,
-    "collapsed": true
+    "width": 240.1007080078125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -280,8 +279,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "d164fe69e540a56e",
+  "active": "c13f37f6fd9ee45e",
   "lastOpenFiles": [
+    "КПО/Микротемы/Типы тестовых двойников.md",
     "КПО/Микротемы/Отношения между классами.md",
     "КПО/Images/Screenshot 2026-09-12 at 09.52.26.png",
     "КПО/Images/Screenshot 2026-09-12 at 09.48.26.png",
@@ -289,7 +289,6 @@
     "КПО/Images/b8cb453d9cc1968e914d93c28620e63c.png",
     "КПО/Лекции/Лекция 1. Введение в КПО.md",
     "КПО/Лекции/Лекция 3. Тестирование ПО.md",
-    "КПО/Микротемы/Типы тестовых двойников.md",
     "КПО/Микротемы",
     "КПО/Лекции/Лекция 6. Структурные паттерны.md",
     "КПО/Images/Screenshot 2026-10-10 at 12.06.43.png",
