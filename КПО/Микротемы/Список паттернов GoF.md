@@ -1,3 +1,4 @@
+#КПО
 ## 1. Порождающие
 1. ***[[Лекция 4. Порождающие паттерны GoF#Abstract factory|Abstract factory]]***
 2. ***[[Лекция 4. Порождающие паттерны GoF#Singleton|Singleton]]***
