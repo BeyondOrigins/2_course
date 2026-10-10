@@ -29,7 +29,6 @@ https://refactoringguru.cn/ru/design-patterns
 https://metanit.com/sharp/patterns
 https://habr.com/ru/articles/210288/
 
-
 ## Структурные паттерны GoF
 https://refactoringguru.cn/ru/design-patterns
 https://metanit.com/sharp/patterns

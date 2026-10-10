@@ -64,7 +64,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -237,10 +237,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "236980daa61b9d76",
+  "active": "c13f37f6fd9ee45e",
   "lastOpenFiles": [
-    "КПО/КПО Must read.md",
     "КПО/Лекции/Лекция 6. Структурные паттерны.md",
+    "КПО/КПО Must read.md",
     "КПО/Images/Screenshot 2026-10-10 at 11.46.54.png",
     "КПО/Images/Screenshot 2026-10-10 at 11.46.28.png",
     "КПО/Images/Screenshot 2026-10-10 at 11.45.54.png",
