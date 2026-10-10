@@ -265,7 +265,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 240.1007080078125
+    "width": 240.1007080078125,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -279,7 +280,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c13f37f6fd9ee45e",
+  "active": "d164fe69e540a56e",
   "lastOpenFiles": [
     "КПО/Микротемы/Отношения между классами.md",
     "КПО/Images/Screenshot 2026-09-12 at 09.52.26.png",
