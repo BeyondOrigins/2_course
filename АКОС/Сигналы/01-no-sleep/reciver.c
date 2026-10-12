@@ -9,23 +9,23 @@ int bit_position = 0; // Позиция бита для занесения ин�
 int bit_value = 0;    // Значение текущего бита
 
 void sigfunc(int sig) {
-  if((sig != SIGUSR1)&&(sig != SIGUSR2)&&(sig != SIGINT)) {
-    return;
-  }
-  // В противном случае обработка отклика
-  if(sig == SIGUSR1) {
-    bit_value = 1;
-    printf("1");
-  } else if(sig == SIGUSR2) {
-    bit_value = 0;
-    printf("0");
-  } if(sig == SIGINT) {
-    printf("\nResult = %d\n", result);
-    exit(0);
-  }
-  fflush(stdout);
-  result |= (bit_value << bit_position);
-  ++bit_position;
+    if((sig != SIGUSR1)&&(sig != SIGUSR2)&&(sig != SIGINT)) {
+        return;
+    }
+    // В противном случае обработка отклика
+    if(sig == SIGUSR1) {
+        bit_value = 1;
+        printf("1");
+    } else if(sig == SIGUSR2) {
+        bit_value = 0;
+        printf("0");
+    } if(sig == SIGINT) {
+        printf("\nResult = %d\n", result);
+        exit(0);
+    }
+    fflush(stdout);
+    result |= (bit_value << bit_position);
+    ++bit_position;
 }
 
 int main() {

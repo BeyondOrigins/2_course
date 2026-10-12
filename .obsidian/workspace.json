@@ -223,8 +223,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "fa1563272464358a",
+  "active": "c13f37f6fd9ee45e",
   "lastOpenFiles": [
+    "АКОС/Сигналы/01-no-sleep/sender",
+    "АКОС/Сигналы/01-no-sleep/reciver",
     "АКОС/Сигналы/03-asynh/sender.c",
     "АКОС/Сигналы/03-asynh/reciver.c",
     "АКОС/Сигналы/03-asynh/Makefile",
@@ -234,8 +236,6 @@
     "АКОС/Сигналы/02-sleep/Makefile",
     "АКОС/Сигналы/02-sleep",
     "АКОС/Сигналы/01-no-sleep/sender.c",
-    "АКОС/Сигналы/01-no-sleep/reciver.c",
-    "АКОС/Сигналы/01-no-sleep/Makefile",
     "АКОС/Bash.md",
     "АКОС/Сигналы/Сигналы в UNIX.md",
     "АиСД/Лекции/Лекция 6.md",
