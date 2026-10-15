@@ -11,7 +11,7 @@ int main() {
     // signal(SIGUSR1, sigfunc);
 
     printf("Sender pid = %d\n", (int)pid);
-    printf("Input reciver PID: "),
+    printf("Input reciver PID: ");
     scanf("%d", &rec_pid);
 
     printf("Input decimal integer number: ");

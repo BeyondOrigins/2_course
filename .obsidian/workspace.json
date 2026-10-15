@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "АКОС/Сигналы/Сигналы в UNIX.md",
+                "file": "Введение в кибербез/Лекция 4.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Сигналы в UNIX"
+              "title": "Лекция 4"
             }
           }
         ],
@@ -109,7 +109,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "eaf315eb6e50fa47",
@@ -223,8 +224,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c13f37f6fd9ee45e",
+  "active": "eaf98b6444dce2f7",
   "lastOpenFiles": [
+    "Англ. экз/Vocabulary/Topic Voc.pdf",
+    "КПО/Лекции/Лекция 5. Поведенческие паттерны.md",
+    "АиСД/Лекции/Лекция 6.md",
+    "АКОС/Сигналы/Сигналы в UNIX.md",
     "АКОС/Сигналы/01-no-sleep/sender",
     "АКОС/Сигналы/01-no-sleep/reciver",
     "АКОС/Сигналы/03-asynh/sender.c",
@@ -235,10 +240,7 @@
     "АКОС/Сигналы/02-sleep/reciver.c",
     "АКОС/Сигналы/02-sleep/Makefile",
     "АКОС/Сигналы/02-sleep",
-    "АКОС/Сигналы/01-no-sleep/sender.c",
     "АКОС/Bash.md",
-    "АКОС/Сигналы/Сигналы в UNIX.md",
-    "АиСД/Лекции/Лекция 6.md",
     "АиСД/Images/Screenshot 2026-10-12 at 14.16.43.png",
     "АиСД/Images/Screenshot 2026-10-12 at 14.10.58.png",
     "АиСД/Images/Screenshot 2026-10-12 at 14.08.40.png",
@@ -250,7 +252,6 @@
     "АиСД/Images/Screenshot 2026-10-12 at 13.53.26.png",
     "АиСД/Лекции/Лекция 5.md",
     "Screenshot 2026-10-12 at 13.23.33.png",
-    "КПО/Лекции/Лекция 5. Поведенческие паттерны.md",
     "АиСД/Алгоритмы и теоремы/Теорема Акра-Баззи.md",
     "Англ общ./Fixed infinitive.md",
     "КПО/Лекции/Лекция 6. Структурные паттерны.md",
