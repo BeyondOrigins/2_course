@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "КПО/Лекции/Лекция 7. DDD (Предметно-ориентированное программирование).md",
+                "file": "КПО/КПО Must read.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Лекция 7. DDD (Предметно-ориентированное программирование)"
+              "title": "КПО Must read"
             }
           }
         ],
@@ -239,6 +239,7 @@
   },
   "active": "c13f37f6fd9ee45e",
   "lastOpenFiles": [
+    "КПО/Лекции/Лекция 7. DDD (Предметно-ориентированное программирование).md",
     "КПО/Images/Screenshot 2026-10-17 at 12.23.52.png",
     "КПО/Images/Screenshot 2026-10-17 at 12.23.34.png",
     "КПО/Images/Screenshot 2026-10-17 at 12.19.32.png",
@@ -249,9 +250,7 @@
     "КПО/Images/Screenshot 2026-10-17 at 12.10.58.png",
     "КПО/Images/Screenshot 2026-10-17 at 12.08.20.png",
     "КПО/Images/Screenshot 2026-10-17 at 12.07.53.png",
-    "КПО/Images/Screenshot 2026-10-17 at 12.07.19.png",
     "КПО/Лекции/Лекция 6. Структурные паттерны.md",
-    "КПО/Лекции/Лекция 7. DDD (Предметно-ориентированное программирование).md",
     "Введение в кибербез/Лекция 4.md",
     "Англ. экз/Vocabulary/Topic Voc.pdf",
     "КПО/Лекции/Лекция 5. Поведенческие паттерны.md",

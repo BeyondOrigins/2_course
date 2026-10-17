@@ -33,3 +33,15 @@ https://habr.com/ru/articles/210288/
 https://refactoringguru.cn/ru/design-patterns
 https://metanit.com/sharp/patterns
 https://habr.com/ru/articles/210288/
+
+## DDD
+https://www.youtube.com/watch?v=pMuiVlnGqjk - что такое DDD
+https://www.youtube.com/watch?v=am-HXycfalo - ограниченные контексты
+https://www.youtube.com/watch?v=T29WzvaPNc8&t=1718s - пример моделирования DDD
+##### Основные принципы DDD
+часть 1: https://habr.com/ru/post/316438/
+часть 2: https://habr.com/ru/post/316890/
+##### Доп. источники
+https://blog-programmista.ru/post/132-ddd-what-is-it.html - что такое DDD
+https://habr.com/ru/post/497656/ - почему вы должны заботиться о каком-то DDD?
+https://martinfowler.com/bliki/BoundedContext.html - bounded context
