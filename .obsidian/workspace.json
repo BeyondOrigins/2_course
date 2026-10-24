@@ -237,7 +237,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 240.1007080078125
+    "width": 240.1007080078125,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -251,7 +252,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c13f37f6fd9ee45e",
+  "active": "b8f56a6b552e4dbf",
   "lastOpenFiles": [
     "КПО/КПО Must read.md",
     "КПО/Лекции/Лекция 8. Эволюция Enterprise-архитектур.md",
