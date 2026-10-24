@@ -7,7 +7,7 @@
 7. [] ().
 8. Time, ... (In 1989, ... .)
 9. [], FANBOYS []. (for, and, nor, but, or, yet, so)
-10. Tag-questions (m isn;t it?)
+10. Tag-questions (isn't it?)
 11. Parenthetical insertions (comments)
 
 In relative clauses we use comma depending on whether the clause is defining or not. (we use comma if it's not defining) (it means that we put commas when the information is not essential)

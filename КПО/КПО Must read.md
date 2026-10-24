@@ -45,3 +45,15 @@ https://www.youtube.com/watch?v=T29WzvaPNc8&t=1718s - пример модели�
 https://blog-programmista.ru/post/132-ddd-what-is-it.html - что такое DDD
 https://habr.com/ru/post/497656/ - почему вы должны заботиться о каком-то DDD?
 https://martinfowler.com/bliki/BoundedContext.html - bounded context
+
+## Эволюция Enterprise-архитектур
+Шпаргалка по MV-паттернам:
+https://habr.com/ru/articles/151219/ 
+Перевод хорошей обзорной статьи по MV-паттернам:
+https://habr.com/ru/companies/mobileup/articles/313538/ 
+Статья, которая дает понимание исторического становления MV-паттернов: 
+https://simpleone.ru/blog/mv-patterns-in-web-application-development 
+Книга Марка Ричардса «Паттерны архитектуры программного  обеспечения», глава «Слоистая архитектура»
+https://systems.education/layered-architecture 
+Перевод статьи Марка Земана о популярных архитектурах  разработки ПО и о том, что между ними общего
+https://habr.com/ru/articles/344164/
