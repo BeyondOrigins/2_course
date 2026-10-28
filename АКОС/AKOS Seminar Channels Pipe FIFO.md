@@ -80,6 +80,9 @@ int mknod(char *path, int mode, int dev);
 1. `mknod MYFIFO p`
 2. `mkfifo -m=rw MYFIFO` (запись со слайда)
 
+>[!important] Отличия между mknod и mkfifo
+>mknod создаёт файлы разных типов (то есть, например, для общения с устройствами или диском), mkfifo создаёт только fifo
+
 Права доступа в `mode`:
 
 | Значение | Смысл |

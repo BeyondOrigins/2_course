@@ -41,7 +41,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FIFO (pipe).md",
+                "file": "АКОС/Микротемы/FIFO (pipe).md",
                 "mode": "source",
                 "source": false
               },
@@ -92,7 +92,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -265,10 +265,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4ce0f73883aaf9e1",
+  "active": "b8f56a6b552e4dbf",
   "lastOpenFiles": [
+    "АКОС/Микротемы/FIFO (pipe).md",
     "АКОС/AKOS Seminar Channels Pipe FIFO.md",
-    "FIFO (pipe).md",
     "АКОС/Микротемы",
     "АКОС/Сигналы в UNIX.md",
     "АКОС/Linux Processes Seminar.md",
