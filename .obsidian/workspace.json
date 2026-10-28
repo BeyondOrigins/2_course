@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "АКОС/POSIX Threads Seminar Notes.md",
+                "file": "АКОС/AKOS Seminar Channels Pipe FIFO.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "POSIX Threads Seminar Notes"
+              "title": "AKOS Seminar Channels Pipe FIFO"
             }
           },
           {
@@ -253,13 +253,14 @@
   },
   "active": "c13f37f6fd9ee45e",
   "lastOpenFiles": [
+    "АКОС/Сигналы в UNIX.md",
+    "АКОС/Linux Processes Seminar.md",
+    "АКОС/POSIX Threads Seminar Notes.md",
     "АКОС/Seminar 02 Files and System Calls.md",
     "АКОС/AKOS Seminar Channels Pipe FIFO.md",
     "АКОС/AKOS Seminar 01 CLI and Bash.md",
     "АКОС/Bash.md",
     "КПО/Лекции/Лекция 8. Эволюция Enterprise-архитектур.md",
-    "АКОС/POSIX Threads Seminar Notes.md",
-    "АКОС/Linux Processes Seminar.md",
     "КПО/КПО Must read.md",
     "КПО/Images/Screenshot 2026-10-24 at 12.17.50.png",
     "КПО/Images/Screenshot 2026-10-24 at 12.14.49.png",
@@ -286,7 +287,6 @@
     "АиСД/Алгоритмы и теоремы/Алгоритмы/Алгоритм Монте-Карло.md",
     "АиСД/Алгоритмы и теоремы/Алгоритмы/Алгоритм Лас-Вегас.md",
     "АиСД/Алгоритмы и теоремы/Алгоритмы/Алгоритм Карацубы.md",
-    "АКОС/Сигналы в UNIX.md",
     "Англ. экз/Books/Topic Voc.pdf",
     "Введение в кибербез/Лекция 4.md",
     "Тервер/Формула полной вероятности.md",
