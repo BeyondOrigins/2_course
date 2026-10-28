@@ -36,6 +36,20 @@
             }
           },
           {
+            "id": "4ce0f73883aaf9e1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "FIFO (pipe).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "FIFO (pipe)"
+            }
+          },
+          {
             "id": "901cd03ef279a55b",
             "type": "leaf",
             "state": {
@@ -78,7 +92,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -251,13 +265,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c13f37f6fd9ee45e",
+  "active": "4ce0f73883aaf9e1",
   "lastOpenFiles": [
+    "АКОС/AKOS Seminar Channels Pipe FIFO.md",
+    "FIFO (pipe).md",
+    "АКОС/Микротемы",
     "АКОС/Сигналы в UNIX.md",
     "АКОС/Linux Processes Seminar.md",
     "АКОС/POSIX Threads Seminar Notes.md",
     "АКОС/Seminar 02 Files and System Calls.md",
-    "АКОС/AKOS Seminar Channels Pipe FIFO.md",
     "АКОС/AKOS Seminar 01 CLI and Bash.md",
     "АКОС/Bash.md",
     "КПО/Лекции/Лекция 8. Эволюция Enterprise-архитектур.md",
@@ -289,7 +305,6 @@
     "АиСД/Алгоритмы и теоремы/Алгоритмы/Алгоритм Карацубы.md",
     "Англ. экз/Books/Topic Voc.pdf",
     "Введение в кибербез/Лекция 4.md",
-    "Тервер/Формула полной вероятности.md",
     "Англ. экз/Writing 1/Graphs Vocabulary (1).pdf",
     "Англ. экз/Writing 1/Tahasoni wr 1.pdf",
     "АиСД/Алгоритмы и теоремы/Теоремы",
@@ -297,7 +312,6 @@
     "АиСД/Алгоритмы и теоремы/Сортировки",
     "Англ. экз/Vocabulary/Topic Voc.pdf",
     "АКОС/Сигналы/01-no-sleep/sender",
-    "АКОС/Сигналы/01-no-sleep/reciver",
-    "АКОС/Сигналы/03-asynh/sender.c"
+    "АКОС/Сигналы/01-no-sleep/reciver"
   ]
 }
