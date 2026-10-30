@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Введение в кибербез/Лекция 4.md",
+                "file": "Введение в кибербез/Лекция 4. Модель OSI.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Лекция 4"
+              "title": "Лекция 4. Модель OSI"
             }
           }
         ]
@@ -194,10 +194,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "901cd03ef279a55b",
+  "active": "c13f37f6fd9ee45e",
   "lastOpenFiles": [
     "Введение в кибербез/Images/lec4_encapsulation.png.png",
-    "Введение в кибербез/Лекция 4.md",
+    "Введение в кибербез/Лекция 4. Модель OSI.md",
     "Введение в кибербез/Images/TCP Handshake Summary.png",
     "Введение в кибербез/Images/TLS Handshake Summary.png",
     "Введение в кибербез/Images/Attack Stages Obsidian.png",
