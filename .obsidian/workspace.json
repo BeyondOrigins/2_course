@@ -180,7 +180,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 240.1007080078125
+    "width": 240.1007080078125,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -194,7 +195,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c13f37f6fd9ee45e",
+  "active": "901cd03ef279a55b",
   "lastOpenFiles": [
     "Введение в кибербез/Лекция 2. История и эволюция киберугроз.md",
     "Введение в кибербез/Введение в кибербезопасность.md",
