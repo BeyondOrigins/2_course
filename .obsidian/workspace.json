@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Введение в кибербез/Лекция 2. История и эволюция киберугроз.md",
+                "file": "Введение в кибербез/Введение в кибербезопасность.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Лекция 2. История и эволюция киберугроз"
+              "title": "Введение в кибербезопасность"
             }
           }
         ]
@@ -180,8 +180,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 240.1007080078125,
-    "collapsed": true
+    "width": 240.1007080078125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -197,20 +196,22 @@
   },
   "active": "901cd03ef279a55b",
   "lastOpenFiles": [
-    "Введение в кибербез/Лекция 3. Классификация угроз и социальная инженерия.md",
     "Введение в кибербез/Лекция 2. История и эволюция киберугроз.md",
+    "Введение в кибербез/Введение в кибербезопасность.md",
+    "Введение в кибербез/Images/Intro Kill Chain Obsidian.png",
+    "Введение в кибербез/Images/Intro Attack Tactics.png",
+    "Введение в кибербез/Images/Gosuslugi Case Overview.png",
+    "Введение в кибербез/Intro Kill Chain Obsidian.png",
+    "Введение в кибербез/Gosuslugi Case Overview.png",
+    "Введение в кибербез/Intro Attack Tactics.png",
+    "Введение в кибербез/Introduction to Cybersecurity (1).md",
+    "Введение в кибербез/Лекция 3. Классификация угроз и социальная инженерия.md",
     "Введение в кибербез/Семинары 2-3. Цифровой след, утечки данных и OSINT.md",
     "Введение в кибербез/Лекция 4. Модель OSI.md",
     "Введение в кибербез/Images/Attack Chain Overview.png",
     "Введение в кибербез/Images/Five Questions Obsidian Notes.png",
     "Введение в кибербез/Images/Lecture 3 Stats.png",
     "Введение в кибербез/Images/Attack Steps Obsidian.png",
-    "Введение в кибербез/Images/Seven Signs Obsidian Summary.png",
-    "Введение в кибербез/Images/OSINT Leak Stats.png",
-    "Введение в кибербез/Images/Maltego OSINT Chain.png",
-    "Введение в кибербез/Images/Spiral Lecture Notes.png",
-    "Введение в кибербез/Images/lec4_encapsulation.png.png",
-    "Введение в кибербез/Images/TCP Handshake Summary.png",
     "Курсач/К прочтению.md",
     "КПО/КПО Must read.md",
     "АиСД/Лекции/Лекция 5.md",
@@ -233,7 +234,6 @@
     "АиСД/Лекции/Лекция 1.md",
     "АиСД/Алгоритмы и теоремы/Теоремы/Теорема Акра-Баззи.md",
     "АиСД/Алгоритмы и теоремы/Теоремы/Первая мастер-теорема (разделяй-и-властвуй).md",
-    "АиСД/Алгоритмы и теоремы/Теоремы/Вторая мастер-теорема (уменьшай-и-властвуй).md",
     "Англ. экз/Books/Topic Voc.pdf",
     "Англ. экз/Writing 1/Graphs Vocabulary (1).pdf",
     "Англ. экз/Writing 1/Tahasoni wr 1.pdf",
