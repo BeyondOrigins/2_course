@@ -4,35 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "004311618cd6edc0",
+        "id": "10a885a7cb497364",
         "type": "tabs",
         "children": [
           {
-            "id": "901cd03ef279a55b",
+            "id": "e9a13f1cdd7d13b1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Введение в кибербез/Лекция 2. История и эволюция киберугроз.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Лекция 2. История и эволюция киберугроз"
-            }
-          },
-          {
-            "id": "79323233ff1e3302",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Введение в кибербез/Микротемы/Типы вредоносного ПО.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Типы вредоносного ПО"
+              "title": "New tab"
             }
           }
         ]
@@ -208,9 +190,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "901cd03ef279a55b",
+  "active": "c13f37f6fd9ee45e",
   "lastOpenFiles": [
+    "АКОС/Семинар 5. Сигналы.md",
+    "АКОС/Семинар 4. Процессы.md",
+    "АКОС/Семинар 3. POSIX threads.md",
+    "АКОС/Семинар 6. Pipes.md",
     "Введение в кибербез/Микротемы/Типы вредоносного ПО.md",
+    "Введение в кибербез/Микротемы/Типы злоумышленников.md",
+    "Введение в кибербез/Лекция 3. Классификация угроз и социальная инженерия.md",
     "Введение в кибербез/Лекция 2. История и эволюция киберугроз.md",
     "Курсач/К прочтению.md",
     "Введение в кибербез/Микротемы/Cyber Kill Chain.md",
@@ -227,7 +215,6 @@
     "Введение в кибербез/Gosuslugi Case Overview.png",
     "Введение в кибербез/Intro Attack Tactics.png",
     "Введение в кибербез/Introduction to Cybersecurity (1).md",
-    "Введение в кибербез/Лекция 3. Классификация угроз и социальная инженерия.md",
     "Введение в кибербез/Семинары 2-3. Цифровой след, утечки данных и OSINT.md",
     "Введение в кибербез/Лекция 4. Модель OSI.md",
     "Введение в кибербез/Images/Attack Chain Overview.png",
@@ -236,19 +223,14 @@
     "Введение в кибербез/Images/Attack Steps Obsidian.png",
     "КПО/КПО Must read.md",
     "АиСД/Лекции/Лекция 5.md",
-    "АКОС/AKOS Seminar 01 CLI and Bash.md",
+    "АКОС/Семинар 1. Bash.md",
     "КПО/Лекции/Лекция 7. DDD (Предметно-ориентированное программирование).md",
     "КПО/Лекции/Лекция 6. Структурные паттерны.md",
-    "АКОС/Сигналы в UNIX.md",
     "craftinginterpreters.com.md",
     "Курсач",
     "АКОС/Микротемы/FIFO (pipe).md",
-    "АКОС/AKOS Seminar Channels Pipe FIFO.md",
     "АКОС/Микротемы",
-    "АКОС/Linux Processes Seminar.md",
-    "АКОС/POSIX Threads Seminar Notes.md",
-    "АКОС/Seminar 02 Files and System Calls.md",
-    "АКОС/Bash.md",
+    "АКОС/Семинар 2. Файлы и системные вызовы.md",
     "Англ. экз/Books/Topic Voc.pdf",
     "Англ. экз/Writing 1/Graphs Vocabulary (1).pdf",
     "Англ. экз/Writing 1/Tahasoni wr 1.pdf",
