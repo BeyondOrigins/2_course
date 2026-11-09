@@ -30,3 +30,5 @@ void heapSort(vector<int>& arr) {
     }
 }
 ```
+## Сложность
+$\Theta (n \ log \ {n})$ в любом случае

@@ -3,10 +3,10 @@
 3. Linking words
 4. Homogeneous parts
 5. Quotes in direct speech
-6. (), []. If/when/although/while...
-7. [] ().
+6. (), `[]`. If/when/although/while...
+7. `[]` ().
 8. Time, ... (In 1989, ... .)
-9. [], FANBOYS []. (for, and, nor, but, or, yet, so)
+9. `[]`, FANBOYS `[]`. (for, and, nor, but, or, yet, so)
 10. Tag-questions (isn't it?)
 11. Parenthetical insertions (comments)
 
