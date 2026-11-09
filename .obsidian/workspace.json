@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "f27dab34edadc654",
+        "id": "0a6a8501dfb489d8",
         "type": "tabs",
         "children": [
           {
-            "id": "457f82c834fa586c",
+            "id": "c05d7803176f4af4",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Семинар 8. Docker.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Семинар 8. Docker"
             }
           }
         ]
@@ -190,8 +194,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c13f37f6fd9ee45e",
+  "active": "c05d7803176f4af4",
   "lastOpenFiles": [
+    "АКОС/Images/docker_vm_hypervisor.png",
+    "АКОС/Images/docker_container_vs_vm.png",
+    "АКОС/Images/docker_client_daemon_registry.png",
+    "АКОС/Images/docker_image_layers.png",
+    "Семинар 8. Docker.md",
     "АиСД/Алгоритмы и теоремы/Сортировки/Radix sort.md",
     "АиСД/Алгоритмы и теоремы/Сортировки/Counting sort.md",
     "АКОС/Семинар 7. Семафоры POSIX.md",
@@ -221,17 +230,12 @@
     "АКОС/Семинар 4. Процессы.md",
     "АКОС/Семинар 3. POSIX threads.md",
     "Введение в кибербез/Микротемы/Типы вредоносного ПО.md",
-    "Введение в кибербез/Микротемы/Типы злоумышленников.md",
-    "Введение в кибербез/Лекция 3. Классификация угроз и социальная инженерия.md",
     "Введение в кибербез/Микротемы",
     "Введение в кибербез/Images/Intro Kill Chain Obsidian.png",
     "Введение в кибербез/Images/Intro Attack Tactics.png",
     "Введение в кибербез/Images/Gosuslugi Case Overview.png",
     "Введение в кибербез/Intro Kill Chain Obsidian.png",
     "Введение в кибербез/Gosuslugi Case Overview.png",
-    "Введение в кибербез/Intro Attack Tactics.png",
-    "Введение в кибербез/Images/Attack Chain Overview.png",
-    "Введение в кибербез/Images/Five Questions Obsidian Notes.png",
     "Курсач",
     "АКОС/Микротемы",
     "Англ. экз/Books/Topic Voc.pdf",
