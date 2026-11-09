@@ -4,16 +4,17 @@
 - Теперь достаточно пройти по массиву C и для каждого number∈{0,...,k−1} в массив A последовательно записать число `C[number]` раз.
 ### Псевдокод
 ```cpp
-function simpleCountingSort(A: int[n]): 
-    for number = 0 to k - 1
-        C[number] = 0 
-    for i = 0 to n - 1
-        C[A[i]] = C[A[i]] + 1;     
-    pos = 0;
-    for number = 0 to k - 1
-        for i = 0 to C[number] - 1
-            A[pos] = number;
-            pos = pos + 1;
+void count_sort(int *a, int n) {
+    int c[100] = {0};
+
+    for (int i = 0; i < n; i++)
+        c[a[i]]++;
+
+    int k = 0;
+    for (int i = 0; i < 100; i++)
+        while (c[i]--)
+            a[k++] = i;
+}
 ```
 
 ## Сложность
