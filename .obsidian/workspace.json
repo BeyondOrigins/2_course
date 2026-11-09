@@ -4,67 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "efa5e4f80cd0bb6e",
+        "id": "f27dab34edadc654",
         "type": "tabs",
         "children": [
           {
-            "id": "3508ddd4432b8bcb",
+            "id": "457f82c834fa586c",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "АиСД/Алгоритмы и теоремы/Сортировки/Radix sort.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Radix sort"
-            }
-          },
-          {
-            "id": "a5a43361d5cd32fc",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "АКОС/Семинар 6. Pipes.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Семинар 6. Pipes"
-            }
-          },
-          {
-            "id": "9578aec2de45e0f5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "АКОС/Семинар 7. Семафоры POSIX.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Семинар 7. Семафоры POSIX"
-            }
-          },
-          {
-            "id": "e33121378f4ee692",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "АиСД/Алгоритмы и теоремы/Сортировки/Counting sort.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Counting sort"
+              "title": "New tab"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -237,15 +190,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9578aec2de45e0f5",
+  "active": "c13f37f6fd9ee45e",
   "lastOpenFiles": [
-    "АКОС/Семинар 6. Pipes.md",
+    "АиСД/Алгоритмы и теоремы/Сортировки/Radix sort.md",
+    "АиСД/Алгоритмы и теоремы/Сортировки/Counting sort.md",
     "АКОС/Семинар 7. Семафоры POSIX.md",
+    "АКОС/Семинар 6. Pipes.md",
     "АиСД/Алгоритмы и теоремы/Сортировки/Bucket sort.md",
     "АиСД/Лекции/Лекция 7.md",
-    "АиСД/Алгоритмы и теоремы/Сортировки/Radix sort.md",
     "АиСД/Лекции/Лекция 8.md",
-    "АиСД/Алгоритмы и теоремы/Сортировки/Counting sort.md",
     "АиСД/Images/Screenshot 2026-11-09 at 13.48.59.png",
     "Msd-sort.png",
     "АиСД/Алгоритмы и теоремы/Сортировки/Heap sort.md",
