@@ -1,5 +1,7 @@
 {
   "baseFontSize": 21,
   "textFontFamily": "",
-  "interfaceFontFamily": ""
+  "interfaceFontFamily": "",
+  "cssTheme": "Typewriter",
+  "showRibbon": true
 }
