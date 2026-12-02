@@ -8,6 +8,60 @@
 ## Суть
 - **Поиск** работает как в обычном двоичном дереве поиска.
 - **Вставка.** Добавляем красный узел. Если его родитель красный, смотрим на дядю — брата родителя. При красном дяде перекрашиваем родителя и дядю в чёрный, а деда в красный, затем продолжаем проверку от деда. При чёрном дяде восстанавливаем свойства поворотами и перекраской. В конце красим корень в чёрный.
+```text
+y = T.nil
+x = T.root
+while x != T.nil:
+	y = x
+	if z.key < x.key:
+		x = x.left
+	else x = x.right
+z.p = y
+if y == T.nil:
+	T.root = z
+elseif z.key < y.key:
+	y.left = z
+else y.right = z
+z.left = T.nil
+z.right = T.nil
+z.color = RED
+RB-Insert_fixup(T, z)
+```
+
+```text
+RB-INSERT-FIXUP(T, z)
+    while z.p.color == RED
+        if z.p == z.p.p.left
+            y ← z.p.p.right
+            if y.color == RED                    // случай 1
+                z.p.color ← BLACK
+                y.color ← BLACK
+                z.p.p.color ← RED
+                z ← z.p.p
+            else
+                if z == z.p.right                // случай 2
+                    z ← z.p
+                    LEFT-ROTATE(T, z)
+                z.p.color ← BLACK                // случай 3
+                z.p.p.color ← RED
+                RIGHT-ROTATE(T, z.p.p)
+        else                                     // зеркальная ветка
+            y ← z.p.p.left
+            if y.color == RED                    // случай 1
+                z.p.color ← BLACK
+                y.color ← BLACK
+                z.p.p.color ← RED
+                z ← z.p.p
+            else
+                if z == z.p.left                 // случай 2
+                    z ← z.p
+                    RIGHT-ROTATE(T, z)
+                z.p.color ← BLACK                // случай 3
+                z.p.p.color ← RED
+                LEFT-ROTATE(T, z.p.p)
+    T.root.color ← BLACK
+```
+
 - **Удаление.** Удаление чёрного узла может уменьшить число чёрных узлов на части путей. Чтобы его выровнять, используем перекраску и повороты с учётом цветов брата и его детей.
 ## Сложность
 Между двумя красными узлами на пути всегда есть чёрный. Поэтому при $n$ ключах высота дерева $h\le 2\log_2(n+1)$. Поиск, вставка и удаление занимают $O(\log n)$ времени в худшем случае. Память — $O(n)$.
