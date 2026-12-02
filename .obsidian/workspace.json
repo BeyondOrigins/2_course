@@ -180,7 +180,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 240.1007080078125
+    "width": 240.1007080078125,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -194,8 +195,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "543a98c94b741e22",
+  "active": "fa1563272464358a",
   "lastOpenFiles": [
+    "АиСД/Images/Screenshot 2026-12-03 at 00.04.33.png",
     "Англ. экз/Vocabulary/Topic Voc.pdf",
     "АиСД/Images/Screenshot 2026-12-02 at 23.02.59.png",
     "КПО/Лекции/Лекция-12. Кэш и CQRS.md",
