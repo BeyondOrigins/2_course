@@ -4,19 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "dec21d81b492cf49",
+        "id": "c4134e66a691db19",
         "type": "tabs",
         "children": [
           {
-            "id": "c60c02d263aae79c",
+            "id": "543a98c94b741e22",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "Англ. экз/Vocabulary/Topic Voc.pdf"
+                "file": "АиСД/Алгоритмы и теоремы/Деревья/RB-дерево.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "Topic Voc"
+              "icon": "lucide-file",
+              "title": "RB-дерево"
             }
           }
         ]
@@ -192,10 +194,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c13f37f6fd9ee45e",
+  "active": "543a98c94b741e22",
   "lastOpenFiles": [
-    "АиСД/Images/Screenshot 2026-12-02 at 23.02.59.png",
     "Англ. экз/Vocabulary/Topic Voc.pdf",
+    "АиСД/Images/Screenshot 2026-12-02 at 23.02.59.png",
     "КПО/Лекции/Лекция-12. Кэш и CQRS.md",
     "КПО/Лекции/Лекция 10. Клиент-серверное и межсервисное взаимодействие.md",
     "КПО/Лекции/Лекция 11. Паттерны отказоустойчивости при межсервисном взаимодействии.md",
