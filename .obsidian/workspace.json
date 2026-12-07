@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "АКОС/Семинар 11. Организация файловой системы в Linux.md",
+                "file": "АКОС/Индексный узел (inode).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Семинар 11. Организация файловой системы в Linux"
+              "title": "Индексный узел (inode)"
             }
           }
         ]
@@ -194,11 +194,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c13f37f6fd9ee45e",
+  "active": "b89e9a869d023263",
   "lastOpenFiles": [
+    "АКОС/Семинар 11. Организация файловой системы в Linux.md",
     "АКОС/Images/Screenshot 2026-12-07 at 14.52.44.png",
     "АКОС/Суперблок.md",
-    "АКОС/Семинар 11. Организация файловой системы в Linux.md",
     "АиСД/Лекции/Лекция 11.md",
     "КПО/Лекции/Лекция 11. Паттерны отказоустойчивости при межсервисном взаимодействии.md",
     "Сведение LCA к RMQ и алгоритм Фарах-Колтона — Бендера.md",
@@ -236,7 +236,6 @@
     "АиСД/Алгоритмы и теоремы/Деревья",
     "КПО/Images/kpo12-on-demand.png",
     "КПО/Images/kpo12-preemptive.png",
-    "КПО/Images/kpo12-singleflight.png",
     "Англ. экз/Writing 1/Tahasoni wr 1.pdf",
     "Англ. экз/Writing 1/Graphs Vocabulary (1).pdf",
     "Введение в кибербез/Микротемы",
