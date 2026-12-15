@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "КПО/Микротемы/Message Bus.md",
+                "file": "КПО/Микротемы/Гарантии доставки.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Message Bus"
+              "title": "Гарантии доставки"
             }
           }
         ]
@@ -194,17 +194,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "aba3c13d62aafd8b",
+  "active": "c13f37f6fd9ee45e",
   "lastOpenFiles": [
+    "КПО/Лекции/Лекция 11. Паттерны отказоустойчивости при межсервисном взаимодействии.md",
+    "КПО/Лекции/Лекция 10. Клиент-серверное и межсервисное взаимодействие.md",
+    "КПО/Микротемы/Гарантии доставки.md",
+    "КПО/Микротемы/Message Bus.md",
     "КПО/Images/Screenshot 2026-12-15 at 20.17.05.png",
     "КПО/Лекции/Лекция 8. Эволюция Enterprise-архитектур.md",
-    "КПО/Микротемы/Message Bus.md",
     "АКОС/Индексный узел (inode).md",
     "АКОС/Суперблок.md",
     "АиСД/Лекции/Лекция 12.md",
     "Англ. экз/Vocabulary/Topic Voc.pdf",
     "Англ. экз/Writing 1/Tahasoni wr 1.pdf",
-    "КПО/Лекции/Лекция 11. Паттерны отказоустойчивости при межсервисном взаимодействии.md",
     "АиСД/Алгоритмы и теоремы/Метод потенциалов.md",
     "АиСД/Алгоритмы и теоремы/Деревья/RMQ & LCA/RMQ и LCA.md",
     "АиСД/Алгоритмы и теоремы/Деревья/RMQ & LCA/Binary Lifting.md",
@@ -220,7 +222,6 @@
     "АКОС/Images/Screenshot 2026-12-07 at 14.52.44.png",
     "Сведение LCA к RMQ и алгоритм Фарах-Колтона — Бендера.md",
     "АиСД/Алгоритмы и теоремы/Деревья/Итоги балансировки BST.md",
-    "КПО/Лекции/Лекция 10. Клиент-серверное и межсервисное взаимодействие.md",
     "КПО/Микротемы/REST API.md",
     "КПО/Микротемы/Request-response, request-reply, polling и callback.md",
     "КПО/Images/Screenshot 2026-12-05 at 18.24.52.png",
@@ -237,7 +238,6 @@
     "АиСД/Images/Screenshot 2026-12-02 at 15.45.26.png",
     "АиСД/Алгоритмы и теоремы/Деревья",
     "КПО/Images/kpo12-on-demand.png",
-    "КПО/Images/kpo12-preemptive.png",
     "Англ. экз/Writing 1/Graphs Vocabulary (1).pdf",
     "Введение в кибербез/Микротемы",
     "Курсач",
